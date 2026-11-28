@@ -10,7 +10,7 @@
 
 Si ce builder vous a aidé, merci de soutenir le développement :
 
-[![Sponsor Lygos](https://img.shields.io/badge/Sponsor-Lygos-blue?style=for-the-badge)](https://pay.lygosapp.com/$etsmeta)
+[![Soutenir](https://img.shields.io/badge/Sponsor-soutient-blue?style=for-the-badge)](https://ltwzsija.mychariow.shop/prd_0km48x4s/checkout)
 ![Version](https://img.shields.io/badge/version-1.9.257261956-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Stars](https://img.shields.io/github/stars/METADIDOMIOFFICIEL/Metadidomi-Builder?style=social)
